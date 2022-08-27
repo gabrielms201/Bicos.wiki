@@ -14,6 +14,7 @@ Programador
 ### Mayara Meneghetti Honda
 
 #### ► Administradora empreendedora com 5 anos de experiência na iniciativa privada. Ênfase no planejamento e coordenação dos processos financeiros, desenvolvendo projetos com criatividade para encontrar soluções diferenciadas que estabeleçam uma rotina eficiente.
+Formada em administração na Universidade Estácio de Sá.
 Programadora com experiência de 3 anos, especializado no desenvolvimento front-end de aplicações web, utilizando a linguagem de programação HTML e administradora da Antedeguemon
 
 ---
