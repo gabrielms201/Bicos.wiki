@@ -9,11 +9,14 @@ Nossa empresa é formada por 4 sócios:
 
 ---
 ### Mayara Meneghetti Honda
+
+#### ► Administradora empreendedora com 5 anos de experiência na iniciativa privada. Ênfase no planejamento e coordenação dos processos financeiros, desenvolvendo projetos com criatividade para encontrar soluções diferenciadas que estabeleçam uma rotina eficiente.
+Programadora com experiência de 12 anos, especializado no desenvolvimento front-end de aplicações web, utilizando a linguagem de programação HTML. 
 ---
 
 ### Paulo Henrique Braga Cechinel
-#### ► Programador de sistemas de informação e engenheiro devops, realiza a manutenção dos servidores e orquestra os conteiners da aplicação
-Formado na Universidade Presbiteriana Mackenzie, estudante de Ciência da computação com interesse pela área de Tecnologia. Profissional com histórico de liderança de equipes de alto desempenho, capaz de tomar decisões assertivas a fim de superar as metas estabelecidas. Experiência de 7 anos em treinamento e desenvolvimento de funcionários, com foco na entrega de um serviço de excelência.
+#### ► Programador de sistemas de informação e engenheiro devops, realiza a manutenção dos servidores e orquestra os containers da aplicação
+Formado na Universidade Presbiteriana Mackenzie, estudante de Ciência da computação com interesse pela área de Tecnologia. Profissional com histórico de liderança de equipes de alto desempenho, capaz de tomar decisões assertivas a fim de superar as metas estabelecidas. Experiência de 2 anos em treinamento e desenvolvimento de funcionários, com foco na entrega de um serviço de excelência.
 
 ---
 ### Ricardo Gabriel Marques dos Santos Ruiz
