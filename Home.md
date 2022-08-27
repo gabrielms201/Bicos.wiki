@@ -1,6 +1,6 @@
 
 # Bem vindo a Wiki da Bicos! 
-![bicos](https://user-images.githubusercontent.com/80182616/187046690-328d9ba6-2033-4d3a-9afa-22815fa57fe9.png)
+
 
 Uma iniciativa da empresa Antedeguemon™
 
