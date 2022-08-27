@@ -11,7 +11,7 @@ Nossa empresa é formada por 4 sócios:
 ### Mayara Meneghetti Honda
 
 #### ► Administradora empreendedora com 5 anos de experiência na iniciativa privada. Ênfase no planejamento e coordenação dos processos financeiros, desenvolvendo projetos com criatividade para encontrar soluções diferenciadas que estabeleçam uma rotina eficiente.
-Programadora com experiência de 12 anos, especializado no desenvolvimento front-end de aplicações web, utilizando a linguagem de programação HTML. 
+Programadora com experiência de 3 anos, especializado no desenvolvimento front-end de aplicações web, utilizando a linguagem de programação HTML e administradora da Antedeguemon
 
 ---
 
