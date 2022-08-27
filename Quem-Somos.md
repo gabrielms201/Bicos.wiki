@@ -6,6 +6,9 @@ Nosso único produto é o Software Bicos
 Nossa empresa é formada por 4 sócios:
 
 ### Gabriel Augusto Ribeiro Gomes
+#### ► Programador front-end com 10 anos de experiência na área, cria a interface e design da Bicos 
+Formado em ciência da computação pela Yale University, onde pode aprender modelos de negócios e engenharia de software. Com foco na experiência de usuário, conquistou um grande nome no mercado de trabalho. Com isso, viu a necessidade de criar uma empresa que reflita em suas qualificações
+Programador 
 
 ---
 ### Mayara Meneghetti Honda
