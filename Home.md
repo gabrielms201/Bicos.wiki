@@ -1,6 +1,6 @@
-# Bem vindo a Wiki da Bicos!
+# Bem vindo a Wiki da Bicos! 
 Uma iniciativa da empresa Antedeguemon
 
-[Quem somos? (apresentação do grupo)](https://github.com/gabrielms201/Bicos/wiki/Quem-Somos)
+* [Quem somos? (apresentação do grupo)](https://github.com/gabrielms201/Bicos/wiki/Quem-Somos)
 
-[Sobre a Bicos (contexto de negócio)](https://github.com/gabrielms201/Bicos/wiki/Sobre-a-Bicos)
+* [Sobre a Bicos (contexto de negócio)](https://github.com/gabrielms201/Bicos/wiki/Sobre-a-Bicos)
