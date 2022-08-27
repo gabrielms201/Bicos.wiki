@@ -11,7 +11,7 @@
 
 O negócio abrange todas as áreas que necessitam de um serviço rápido, sem burocracia e com praticidade.
 
-Visamos solucionar problemas para dois lados: Aquele que necessitam de um serviço, e aqueles que são qualificados e precisam realizar um trabalho na qual é apto.
+Visamos solucionar problemas para os dois lados: Aqueles que necessitam de um serviço, e aqueles que são qualificados e precisam realizar um trabalho na qual são aptos.
 
 ## Lista de atividades do negócio
 ### Bicos:
