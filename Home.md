@@ -5,4 +5,4 @@ Uma iniciativa da empresa Antedeguemon
 
 * [Sobre a Bicos (contexto de negócio)](https://github.com/gabrielms201/Bicos/wiki/Sobre-a-Bicos)
 
-* [Como funciona? (lista de atividades)](https://github.com/gabrielms201/Bicos/wiki/Lista-de-atividades-do-neg%C3%B3cio)
+* [Como funciona? (cenário de negócio)](https://github.com/gabrielms201/Bicos/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio)
