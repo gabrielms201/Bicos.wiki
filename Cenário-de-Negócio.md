@@ -8,6 +8,10 @@
 
 ## Análise do cenário de negócio
 ## Fronteiras do negócio
+
+O negócio abrange todas as áreas que necessitam de um serviço rápido, sem burocracia e com praticidade.
+Visamos solucionar problemas para dois lados: Aquele que necessitam de um serviço, e aqueles que são qualificados e precisam realizar um trabalho na qual é apto.
+
 ## Lista de atividades do negócio
 ### Bicos:
 1. Verifica o cadastro do contratante e do prestador de serviços (Valida os dados).
