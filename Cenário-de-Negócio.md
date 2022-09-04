@@ -43,8 +43,9 @@ Visamos solucionar problemas para os dois lados: Aqueles que necessitam de um se
 6. Se aprovado, realiza o serviço.
 7. Avalia o contratante.
 ## Informações de entrada e saída de cada atividade de negócio
-[Fluxo das Atividades de Negócio entre os envolvidos](https://i.imgur.com/b4NjhF4.png):
-![Diagrama_em_branco](https://user-images.githubusercontent.com/80182616/187091557-7b426084-add0-4a70-8d91-cfab09ba1fa1.png)
+[Fluxo das Atividades de Negócio entre os envolvidos](https://i.imgur.com/cYdz8f2.jpg):
+![Diagrama_em_branco](https://user-images.githubusercontent.com/88861376/188336083-81f607fe-faa6-4720-9942-71de0c56ddc9.jpeg)
+
 
 
 
