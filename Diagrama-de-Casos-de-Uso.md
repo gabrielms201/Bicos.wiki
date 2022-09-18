@@ -4,13 +4,13 @@
 ![](https://i.imgur.com/PfWl0wd.png)
 
 
-Atores identificados:
+**Atores identificados:**
 
 ► Contratante: Usuário cadastrado na bicos que deseja procurar um empregado para realizar o bico que foi solicitado
 ► Empregado: Usuário cadastrado na bicos que deseja oferecer sua mão de obra a um contratante
 ► Profissional Bicos: Monitora os cadastros e registros de bicos, também cuida dos pagamentos
 
-Dicionário:
+**Dicionário:**
 
 |Ator                              |  Caso de uso     | Descrição do caso de uso                                                    |
 |----------------------------------|------------------|---------------------------------------------------------------------------- |
