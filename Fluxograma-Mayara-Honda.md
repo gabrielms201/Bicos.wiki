@@ -1,5 +1,5 @@
-[Fluxograma - Fluxo Principal Mayara](https://i.imgur.com/y8PmwHC.jpg)
-[Fluxograma - Fluxo Alternativo Mayara](https://i.imgur.com/w9tggi0.jpg)
+[Fluxograma - Fluxo Principal Mayara ||](https://i.imgur.com/y8PmwHC.jpg)
+[Fluxograma - Fluxo Alternativo Mayara ||](https://i.imgur.com/w9tggi0.jpg)
 [Fluxograma - Fluxo Alternativo II Mayara](https://i.imgur.com/rnbu9v5.jpg)
 ![fluxograma-0](https://user-images.githubusercontent.com/84352902/192161746-f31208f7-4883-4828-96e5-76d24fc41fd1.jpeg)
 ![fluxograma-1](https://user-images.githubusercontent.com/84352902/192161753-477dd0da-a0e4-4965-a125-63842cfd792a.jpeg)
