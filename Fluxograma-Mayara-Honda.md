@@ -1,3 +1,10 @@
+# Caso de Uso: Envia Pagamento
+
+
+## Fluxo Principal do Envia Pagamento
+* Aluna: Mayara Meneghetti Honda       ||     TIA: 32152280
+
+
 [Fluxograma - Fluxo Principal Mayara ||](https://i.imgur.com/y8PmwHC.jpg)
 [Fluxograma - Fluxo Alternativo Mayara ||](https://i.imgur.com/w9tggi0.jpg)
 [Fluxograma - Fluxo Alternativo II Mayara](https://i.imgur.com/rnbu9v5.jpg)
