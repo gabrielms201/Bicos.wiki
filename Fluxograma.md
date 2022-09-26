@@ -1,4 +1,4 @@
-* [Fluxograma Gabriel Gomes](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes)
+* [Fluxograma Gabriel Gomes - Registro de Usuário](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes)
 
 
 * [Fluxograma Mayara Honda - Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Mayara-Honda)
