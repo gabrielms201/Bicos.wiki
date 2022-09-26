@@ -1,4 +1,4 @@
-# Caso de Uso: Propor um bico
+# Caso de Uso: Candidatar a um bico
 
 
 ## [Fluxo principal (caminho feliz - sequencia de passos do cenário que leva o Ator(es) atingir a meta)](https://imgur.com/fchItgf)
