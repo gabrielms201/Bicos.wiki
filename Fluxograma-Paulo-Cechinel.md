@@ -1,10 +1,11 @@
 # Caso de Uso: Propor um bico
 
 
-## [Fluxo principal (caminho feliz - sequencia de passos do cenário que leva o Ator(es) atingir a meta)](https://i.imgur.com/hZRLb2P.png)
-![image](https://user-images.githubusercontent.com/88861376/192183082-2b78fcbc-ed08-49e8-a5ad-a33dc2b06e56.png)
+## [Fluxo principal (caminho feliz - sequencia de passos do cenário que leva o Ator(es) atingir a meta)](https://imgur.com/fchItgf)
+![image](https://user-images.githubusercontent.com/88861376/192183700-42b6c1d3-b10f-4e8b-8c2c-11dc978d292a.png)
 
 
-## [Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção).](https://imgur.com/e8NJIr6)
-![image](https://user-images.githubusercontent.com/88861376/192183488-4855c7a2-8840-4594-804f-a653278f9dfe.png)
+## [Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção).](https://imgur.com/3Z9ytrr)
+![image](https://user-images.githubusercontent.com/88861376/192183758-ec5f4e45-6aba-4ff7-9cfc-609c0bc06ab7.png)
+
  
