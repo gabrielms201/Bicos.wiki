@@ -7,5 +7,5 @@
 * [Fluxograma Paulo Braga](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Paulo-Braga)
 
 
-* [Fluxograma Ricardo Ruiz](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Ricardo-Ruiz)
+* [Fluxograma Ricardo Ruiz - Propõe o Bico](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Ricardo-Ruiz)
 
