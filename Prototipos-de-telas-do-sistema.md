@@ -1,11 +1,11 @@
-* [Prototipo Gabriel Gomes - X](y)
+* [Prototipo Gabriel Gomes - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo---Gabriel-Gomes)
 
 
-* [Prototipo Mayara Honda - X](y)
+* [Prototipo Mayara Honda - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Mayara-Honda)
 
 
-* [Prototipo Paulo Braga - X](y)
+* [Prototipo Paulo Braga - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Paulo-Braga)
 
 
-* [Prototipo Ricardo Ruiz - X](y)
+* [Prototipo Ricardo Ruiz - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Ricardo-Ruiz)
 
