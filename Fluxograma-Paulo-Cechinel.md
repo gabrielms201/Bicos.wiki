@@ -7,9 +7,9 @@ Pós-condição: Encerra o procedimento
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
 |                                                                                   |1. Pede ao candidato passar suas informações   |
-| 2.Informa suas capacidades e dados pessoais                                       |                                               |
+| 2. Informa suas capacidades e dados pessoais                                       |                                               |
 |                                                                                   |3. Associa seus dados com vagas semelhantes ao seu perfil|                                                                                   |4. Se candidata as vagas de interesse|                                             |                                               |                                               |5. Contratante analisa o perfil do candidato                                       |                                               |
 |6. Contratante informa ao candidato a aprovação                                    |                                               |
-|                                                                                   | 7.O sistema mostra que o candidato está aprovado para o serviço|
-|                                                                                   | 8.O sistema informa que a vaga foi preenchida | 
+|                                                                                   | 7. O sistema mostra que o candidato está aprovado para o serviço|
+|                                                                                   | 8. O sistema informa que a vaga foi preenchida | 
 
