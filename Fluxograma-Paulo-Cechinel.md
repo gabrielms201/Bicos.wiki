@@ -27,6 +27,6 @@ Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do
 |4. Se candidata as vagas de interesse                                              |                                               | 
 |5. Contratante analisa o perfil do candidato                                       |                                               | 
 |6. Contratante informa ao candidato a reprovação                                   |                                               | 
-|                                                                                   |O sistema mostra que o candidato está reprovado para o serviço| 
+|                                                                                   |7. O sistema mostra que o candidato está reprovado para o serviço| 
 
-
+#### ⇨ Pós-condição: Encerra o procedimento
