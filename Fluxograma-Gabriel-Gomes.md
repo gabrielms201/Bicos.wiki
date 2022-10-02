@@ -15,6 +15,11 @@ Pós condição: Encerra o processo
 |                                          |5. Confirma e libera o uso livre do site para o usuário|                
 
 
+
+
+Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção)
+
+
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
 |1. O usuário insere os dados pedidos pelo sistema                  |                                          |
