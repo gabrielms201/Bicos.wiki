@@ -3,9 +3,31 @@ TIA: 32134908
 
 # Caso de Uso: Propor um bico
 
+### Fluxo principal (caminho feliz: sequência de passos do cenário que leva o ator(es) atingir a meta)
+#### ⇨ Pré condição: Perguntar ao contratante se ele quer abrir um bico
+|Ator                                      |     Sistema                                                                       |
+|------------------------------------------|-----------------------------------------------------------------------------------|
+| 1. O Contratante solicita para a bicos o cadastro de uma nova vaga                |                                          |
+|                                                                                   | 2. Exige as informações sobre a vaga     |
+| 3. O contratante informa os dados sobre a vaga                                    |                                          |
+|                                                                                   | 4. Armazena as informações sobre a vaga  |
+| 5. Funcionário da bicos analisa os dados do serviço                               |                                          |
+| 6. Funcionário da bicos aprova a abertura do serviço                              |                                          |
+| 7. O contratante divulga a vaga no setor que lhe interessa                        |                                          |
+|                                                                                   | 8. Anuncia a abertura de uma nova vaga   | 
+                                   
+#### ⇨ Pós condição: Encerra o procedimento
 
-## [Fluxo Principal](https://i.imgur.com/anFWIgo.png)
-![image](https://user-images.githubusercontent.com/80182616/192172722-dac2baac-7df4-43c1-bb9a-7ea8cf2712a6.png)
+---
 
-## [Fluxo Alternativo](https://i.imgur.com/MNA4cs5.png)
-![image](https://user-images.githubusercontent.com/80182616/192172808-5c6cea97-efec-45d6-9f97-487c8849dea9.png)
+### Fluxo alternativo I [Recusar abertura de um bico] (cenários que descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exeção)
+#### ⇨ Pré condição: Perguntar ao contratante se ele quer abrir um bico
+|Ator                                      |     Sistema                                                                       |
+|------------------------------------------|-----------------------------------------------------------------------------------|
+| 1. O Contratante solicita para a bicos o cadastro de uma nova vaga                |                                          |
+|                                                                                   | 2. Exige as informações sobre a vaga     |
+| 3. O contratante informa os dados sobre a vaga                                    |                                          |
+|                                                                                   | 4. Armazena as informações sobre a vaga  |
+| 5. Funcionário da bicos analisa os dados do serviço                               |                                          |
+| 6. Funcionário da bicos **recusa** a abertura do serviço                          |                                          |                                   
+#### ⇨ Pós condição: Encerra o procedimento
