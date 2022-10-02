@@ -3,8 +3,9 @@ TIA: 32134762
 
 # Caso de Uso: Registro de Usuário
 
-Pré-condição: Fornece a página para o preenchimento de dados
-Pós condição: Encerra o processo
+
+#### ⇨ Pré-condição: Fornece a página para o preenchimento de dados
+
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
@@ -15,7 +16,9 @@ Pós condição: Encerra o processo
 |                                          |5. Confirma e libera o uso livre do site para o usuário|                
 
 
+#### ⇨ Pós condição: Encerra o processo
 
+---
 
 Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção)
 
