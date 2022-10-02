@@ -12,4 +12,13 @@ Pós condição: Encerra o processo
 |                                          |2. Guarda as informações                                         |
 |3. Um funcionário da bicos analisa os dados e aprova a existência do usuário no sistema|                                          |
 |                                          |4. Armazena os dados  |
-|                                          |5. Confirma e libera o uso livre do site para o usuário|                               
+|                                          |5. Confirma e libera o uso livre do site para o usuário|                
+
+
+|Ator                                      |     Sistema                                                                       |
+|------------------------------------------|-----------------------------------------------------------------------------------|
+|1. O usuário insere os dados pedidos pelo sistema                  |                                          |
+|                                                                                   |2. Guarda as informações        |
+|3. Um funcionário da bicos analisa os dados e reprova a existência do usuário no sistema|                                          |
+|                                                                                   |4. Armazena os dados  |
+|                               |                                          |5. Pós condição: Encerra o processo|                                                       
