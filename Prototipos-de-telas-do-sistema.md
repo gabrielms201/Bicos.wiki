@@ -1,4 +1,4 @@
-* [Prototipo abriel Gomes - X](y)
+* [Prototipo Gabriel Gomes - X](y)
 
 
 * [Prototipo Mayara Honda - X](y)
