@@ -1,8 +1,6 @@
 # Caso de Uso: Candidatar ao bico
 
-Pré-condição: Coletar dados do sistema
-Pós-condição: Encerra o procedimento
-
+#### ⇨ Pré-condição: Coletar dados do sistema
 
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
@@ -14,9 +12,9 @@ Pós-condição: Encerra o procedimento
 |                                                                                   | 8. O sistema informa que a vaga foi preenchida| 
 |                                                                                   |                                               | 
 
+#### ⇨ Pós-condição: Encerra o procedimento
 
-
-
+---
 
 
 Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção). 
