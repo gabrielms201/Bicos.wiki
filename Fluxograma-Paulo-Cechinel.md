@@ -14,6 +14,14 @@ Pós-condição: Encerra o procedimento
 |                                                                                   | 8. O sistema informa que a vaga foi preenchida| 
 |                                                                                   |                                               | 
 
+
+
+
+
+
+
+
+
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
 |                                          |1. Pede ao candidato passar suas informações                                            | 
