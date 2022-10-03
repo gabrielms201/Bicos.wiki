@@ -28,7 +28,7 @@ Com a finalização da proposta do bico, o contratante é notificado que o a sol
 # 4- Fluxo principal
 Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará como "Aguardando" (ou seja, aguardando por um prestador de serviço)
 <p align="center">
-  <img width="775" height="1386" src="https://i.imgur.com/HWFz5Jh.png">
+  <img width="770" height="1390" src="https://i.imgur.com/HWFz5Jh.png">
 </p>
 
 # 5- Fluxo alternativo
