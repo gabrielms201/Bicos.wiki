@@ -1,9 +1,12 @@
+* Aluna: Mayara Meneghetti Honda       ||     TIA: 32152280
+
 Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) para quando um contratante deseja efetuar o pagamento do bico.
+(Envia Pagamento)
 
 Segue abaixo a descrição do protótipo:
 
 
-## Usuário Contratande da BICOS
+## Usuário Contratande da BICOS (Mostra a tela do usuário Contratante)
 
 ### Página Inicial - Permite que o contratante navegue pelo aplicativo
 
@@ -34,7 +37,7 @@ Segue abaixo a descrição do protótipo:
 ![image](https://user-images.githubusercontent.com/84352902/193495336-c598358f-83c8-4ca2-82be-3fffff26d65f.png)
 
 ----------------------------------------------------------------
-## Usuário Contratado da BICOS
+## Usuário Contratado da BICOS (Mostra a tela do usuário Contratado)
 
 ### Página Inicial - Permite que o contratante navegue pelo aplicativo
  
