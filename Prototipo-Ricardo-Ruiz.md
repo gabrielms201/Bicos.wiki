@@ -22,7 +22,7 @@ Após escolher propor um bico, o usuário será levado para uma tela onde é sol
 # 3- Tela de confirmação da solicitação
 Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
 <p align="center">
-  <img width="775" height="1386" src="https://i.imgur.com/zufxvQQ.png">
+  <img width="734" height="1384" src="https://i.imgur.com/zufxvQQ.png">
 </p>
 
 # 4- Fluxo principal
