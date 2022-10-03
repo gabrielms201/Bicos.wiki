@@ -67,3 +67,13 @@ A descrição do sistema virá a partir de uma interação entre o usuário, o s
 • Havendo algum tipo de denúncia os funcionários serão aptos para analisar as conversas dos usuários e os dados.
 
 • As avaliações dos usuários serão mantidas no sistema e aberta para o público analisar e tirarem suas conclusões.
+
+2.1. Outros sistemas
+
+• A bicos terá a ajuda de sistemas bancários e softwares para facilitar e garantir a segurança do usuário.
+
+• O sistema poderá ser configurado visualmente para se adequar ao conforto exigido pelo usuário.
+
+2.2. Análise do resultado
+
+• Após todas as análises, a conclusão é de que a bicos gostaria de prover mais liberdade e agilidade nos processos de confirmações e prazos.
