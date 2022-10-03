@@ -16,7 +16,7 @@ Para um contratante propor um bico, é necessário que o usuário esteja na tela
 # 2- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico.
 <p align="center">
-  <img width="775" height="1386" src="https://i.imgur.com/e15UkmN.png">
+  <img width="770" height="1390" src="https://i.imgur.com/e15UkmN.png">
 </p>
 
 # 3- Tela de confirmação da solicitação
@@ -34,5 +34,5 @@ Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará
 # 5- Fluxo alternativo
 Esse é o fluxo alternativo: essa tela representa o resultado de um bico não aprovado pela Bicos após a análise dos profissionais bicos
 <p align="center">
-  <img width="775" height="1386" src="https://i.imgur.com/0qsaDJ8.png">
+  <img width="713" height="1352" src="https://i.imgur.com/0qsaDJ8.png">
 </p>
