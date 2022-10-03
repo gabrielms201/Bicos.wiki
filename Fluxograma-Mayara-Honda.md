@@ -21,6 +21,28 @@
 | 12.Profissional da Bicos verifica se foi realizada alguma avaliação e as analisa        |    | 
 |                                                                                       |13.Armazena as possíveis avaliações    | 
 
+
+
+|Ator                                      |     Sistema                                                                       |
+|------------------------------------------|-----------------------------------------------------------------------------------|
+| 1.O contratante envia o pagamento referente ao serviço a ser realizado pelo profissional escolhido|                                          |
+|                                                                                   | 2.Confirma o pagamento      |
+|                                                                                   | 3.Notifica que o pagamento foi efetuado  |
+| 4.Contratante avisa que contratado não apareceu                           |   |
+|                                |5.Contrata outro profissional com as mesmas qualificações e valor do contratado anterior                                          |
+| 6.Contratado finaliza o pedido e avisa na plataforma|                                          |
+|  |7.Confirma finalização                                          |
+|8.O contratante pode ou não avaliar o serviço do empregado e o serviço da Bicos           |  | 
+|9.Profissional da Bicos verifica se foi realizada alguma avaliação e as analisa          |    | 
+|                                                       |10.Armazena as possíveis avaliações    | 
+|         |11.Envia pagamento para o contratado    | 
+|12.Contratado recebe o pagamento        |    | 
+|13.Contratado pode ou não avaliar o serviço realizado e o serviço da Bicos        |   |
+|14.Profissional da Bicos verifica se foi realizada alguma avaliação e as analisa        |   |
+|        |15.Armazena as possíveis avaliações   |
+|        |16.Armazena as possíveis avaliações   | 
+
+
                                    
 #### ⇨ Pós condição: Encerra o procedimento
 No fluxo Envia Pagamento, os atores são o sistema, o contratante, o contratado e o profissional da Bicos. Ocorre da seguinte maneira:
