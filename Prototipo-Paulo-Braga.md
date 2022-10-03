@@ -1,7 +1,8 @@
 
 # 1- Resumo sobre o empregado
 
-[![image](https://user-images.githubusercontent.com/88861376/193496615-f6b2e9ee-e9f6-4ef0-90bf-3d895d596de6.png)](https://imgur.com/a/F9CD8qf)
+![image](https://user-images.githubusercontent.com/88861376/193496685-635911bb-4d58-4f15-8470-3a9423fb212f.png)
+
 
 ---
 
