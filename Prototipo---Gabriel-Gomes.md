@@ -1,6 +1,6 @@
 # Protótipo de telas : Registro de Usuário
 
-Aluno: Gabriel Augusto Ribeiro Gomes Ruiz TIA: 32134762
+Aluno: Gabriel Augusto Ribeiro Gomes TIA: 32134762
 
 # 1- Tela inicial
 ![image](https://i.imgur.com/UVNIiiM.png)
