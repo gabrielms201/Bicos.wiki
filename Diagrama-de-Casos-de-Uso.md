@@ -30,7 +30,7 @@
 
 ---
 
-#Descritivo
+Descritivo
 
 Registro – Os usuários (contratante e empregado) irão inserir seus dados no site da bicos para que os funcionários avaliem e possibilitem ou não a permanência destes usuários no sistema, se aprovados os users podem utilizar o site normalmente. 
 
