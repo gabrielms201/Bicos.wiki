@@ -63,5 +63,5 @@ Fluxo Alternativo II - cenários descrevem formas alternativas de comportamento 
 
                                    
 
-No fluxo Envia Pagamento, os atores são o sistema, o contratante, o contratado e o profissional da Bicos. Ocorre da seguinte maneira:
+No fluxo Envia Pagamento (caminho feliz), os atores são o sistema, o contratante, o contratado e o profissional da Bicos. Ocorre da seguinte maneira:
 O contratante efetua o pagamento referente ao trabalho que ele anuncia e espera a confirmação de pagamento do sistema. A pré-condição do sistema é que o trabalho anunciado pelo contratante esteja dentro das normas da empresa. Assim que for confirmado o pagamento, o contratante aguarda a finalização do trabalho que foi incubido ao contratado. Após a confirmação da finalização, o contratante pode avaliar o trabalho e a plataforma Bicos. O profissional da Bicos, por sua vez, analisa as avaliações (caso tenham feito ) e o sistema as armazena. Em seguida, o sistema efetua o pagamento do contratado, que também tem a oportunidade de avaliar o trabalho e a plataforma Bicos. O profissional da Bicos avalia se teve ou não alguma avaliação e faz a análise. O sistema armazena as avaliações e tem como pós-condição a finalização da operação.
