@@ -8,6 +8,7 @@ Na 1º vez do acesso a essa área o empregado vai inserir alguns dados sobre o p
 
 # 2- Área de atuação
 Nesta área o usuário irá informar quais seus conhecimentos e confirmar algumas informações
+
 ![image](https://user-images.githubusercontent.com/88861376/193496718-9a4573eb-eeac-4747-bfd6-a36cae7e74d8.png)
 
 ---
@@ -20,4 +21,5 @@ Nesta área o usuário irá informar quais seus conhecimentos e confirmar alguma
 
 # 4- Candidatura nos bicos
 Aqui o user vai ter em mão o estado da sua candidatura em algum bico
+
 ![image](https://user-images.githubusercontent.com/88861376/193496826-95259354-c82a-4593-a376-f7ae08228e03.png)
