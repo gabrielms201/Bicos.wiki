@@ -27,3 +27,29 @@
 | Empregado                        | Realiza bico              | Realiza o serviço pedido pelo contratante                          |
 | Empregado                        | <Extend> Avalia a Bicos   | Pode avaliar a bicos (sistema)                                     |
 | Empregado                        | <Extend> Avalia o serviço | Pode avaliar o seu contratante                                     |
+
+---
+
+#Descritivo
+
+Registro – Os usuários (contratante e empregado) irão inserir seus dados no site da bicos para que os funcionários avaliem e possibilitem ou não a permanência destes usuários no sistema, se aprovados os users podem utilizar o site normalmente. 
+
+ 
+
+Propor um bico – O contratante vai informar quais as atividades a respeito do bico proposto, após isso ele será enviado para uma análise por parte dos funcionários da bicos, se for aprovado a vaga será incluída no sistema para os empregados se candidatarem. 
+
+ 
+
+Candidatura – Assim que o empregado analisar a vaga e se candidatar, o contratante vai analisar e aprovar ou não a participação daquele empregado no bico desejado. 
+
+ 
+
+Enviar pagamento – O contratante irá enviar o pagamento para a bicos para que seja assegurado de que o empregado receberá o dinheiro após o término do seviço 
+
+ 
+
+Realização do bico – O bico será realizado pelo empregado a partir do momento em que a bicos sinalizar que o pagamento foi enviado e será liberado após a realização do serviço 
+
+ 
+
+Avaliação - A partir do momento da liberação do dinheiro, a bicos irá pedir para que os usuários enviem avaliações a respeito da participação da bicos e dos participantes do serviço, tudo será coletado e armazenado nos servidores para ser dada um feedback posterior e melhorar a análise dos usuários. 
