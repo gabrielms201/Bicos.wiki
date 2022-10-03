@@ -1,4 +1,10 @@
+Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) para quando um contratante deseja efetuar o pagamento do bico.
+
+Segue abaixo a descrição do protótipo:
+
+
 ## Usuário Contratande da BICOS
+
 ### Página Inicial - Permite que o contratante navegue pelo aplicativo
 
 ![image](https://user-images.githubusercontent.com/84352902/193494949-d5d6f293-910e-47c1-ba55-fc508e8e0dbe.png)
