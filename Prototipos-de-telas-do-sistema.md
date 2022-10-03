@@ -7,5 +7,5 @@
 * [Prototipo Paulo Braga - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Paulo-Braga)
 
 
-* [Prototipo Ricardo Ruiz - X](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Ricardo-Ruiz)
+* [Prototipo Ricardo Ruiz - Propor um bico](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Ricardo-Ruiz)
 
