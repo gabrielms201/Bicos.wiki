@@ -1,6 +1,7 @@
 # Protótipo de telas : Propor um bico
 
-Foi feito o protótipo de telas para quando um contratante deseja propor o bico.
+Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) para quando um contratante deseja propor o bico.
+
 Segue abaixo a descrição do protótipo:
 
 # 1- Meus bicos
