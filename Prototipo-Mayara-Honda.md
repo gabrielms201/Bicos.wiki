@@ -1,7 +1,7 @@
 * Aluna: Mayara Meneghetti Honda       ||     TIA: 32152280
 
 Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) para quando um contratante deseja efetuar o pagamento do bico.
-(Envia Pagamento)
+(Envia Pagamento - Caminho feliz)
 
 Segue abaixo a descrição do protótipo:
 
