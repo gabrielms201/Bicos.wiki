@@ -1,5 +1,8 @@
 # Protótipo de telas : Propor um bico
 
+Aluno: Ricardo Gabriel Marques dos Santos Ruiz TIA: 32134908
+
+
 Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) para quando um contratante deseja propor o bico.
 
 Segue abaixo a descrição do protótipo:
