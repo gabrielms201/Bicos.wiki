@@ -12,12 +12,11 @@ Fluxo Principal (caminho feliz) - Sequência de passos do cenário que leva o At
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
-|1. O contratante abre a página de pagamento||
-||2. O sistema apresenta as formas de pagamento|
-|3. O contratante escolhe a forma de pagamento||
-||4. O sistema retorna a página de pagamento escolhida pelo contratante solicitando as informações necessárias|
-|5. O contratante preenche as informações e finaliza o pagamento||
-||6. O sistema valida as informações e notifica que a operação foi bem sucedida|
+|1. O contratante escolhe a forma de pagamento ||
+||2. O sistema apresenta o preço total e solicita as informações pessoais|
+|3. O contratante fornece as informações pessoais||
+||4. O sistema valida as informações e confirma o pagamento|
+||5. O sistema envia um e-mail confirmando o pagamento|
 
 
 
@@ -26,14 +25,13 @@ Fluxo Alternativo - cenários descrevem formas alternativas de comportamento do 
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
-|1. O contratante abre a página de pagamento||
-||2. O sistema apresenta as formas de pagamento|
-|3. O contratante escolhe a forma de pagamento||
-||4. O sistema retorna a página de pagamento escolhida pelo contratante solicitando as informações necessárias|
-|5. O contratante preenche as informações e finaliza o pagamento||
-||6. O sistema valida as informações e retorna uma notificação de erro na operação|
-||7. O sistema retorna a página de pagamento indicando os campos com erro|
-|8. Retornar ao passo 5 do fluxo principal||
+|1. O contratante escolhe a forma de pagamento ||
+||2. O sistema apresenta o preço total e solicita as informações pessoais|
+|3. O contratante fornece as informações pessoais||
+||4. O sistema retorna campos preenchidos com erro|
+|5. O contratante corrige os campos com erro||
+||6. O sistema valida as informações e confirma o pagamento|
+||7. O sistema envia um e-mail confirmando o pagamento|
 
                                    
 -----------------------------------------------------------------------------------------------------------------------------------------------------
