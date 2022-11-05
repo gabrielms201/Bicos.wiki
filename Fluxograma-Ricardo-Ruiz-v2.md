@@ -13,7 +13,7 @@ TIA: 32134908
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga     |
 | 3. O contratante informa os dados sobre a vaga                                    |                                                       |
 |                                                                                   | 4. Analisa e armazena as informações enviadas         |
-|                                                                                   | 5. Aprova a criação da vaga, enviando uma notificação | 
+|                                                                                   | 5. Aprova a criação da vaga                           | 
 |                                                                                   | 6. Anuncia a abertura de uma nova vaga                | 
                                    
 #### ⇨ Pós condição: Encerra o procedimento
@@ -30,7 +30,7 @@ Ao passar por todas as etapas do cadastro do bico, o usuário deve ter o seu bic
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga       |
 | 3. O contratante informa os dados sobre a vaga                                    |                                                         |
 |                                                                                   | 4. Analisa e armazena as informações informadas         |
-|                                                                                   | 5. Recusa a criação da vaga, e através de uma notificação exibe o motivo da recusa |                           
+|                                                                                   | 5. Cancela a criação da vaga, e exibe o motivo do cancelamento |                           
 #### ⇨ Pós condição: Encerra o procedimento
 
 Esse fluxo representa a realização de uma proposta de bico realizada por um contratante, seguindo o caminho alternativo:
