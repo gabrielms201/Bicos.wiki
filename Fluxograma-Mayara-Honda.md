@@ -8,7 +8,7 @@
 #### ⇨ Pós condição: O sistema confirma o pagamento efetuado (tracking)
 
 
-Fluxo Principal (caminho feliz) - Sequência de passos do cenário que leva o Ator(es) atingir a meta
+Fluxo Principal (caminho feliz) [Informações preenchidas corretamente e pagamento aceito] - Sequência de passos do cenário que leva o Ator(es) atingir a meta
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
@@ -23,7 +23,7 @@ Fluxo Principal (caminho feliz) - Sequência de passos do cenário que leva o At
 
 
 
-Fluxo Alternativo - cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção
+Fluxo Alternativo [Informações preenchidas incorretamente]- cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@ Fluxo Alternativo - cenários descrevem formas alternativas de comportamento do 
 ||8. O sistema valida as informações fornecidas com o processador de pagamentos e a operadora da conta e confirma o pagamento|
 ||9. O sistema envia um e-mail confirmando o pagamento|
 
-Fluxo Alternativo - cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção
+Fluxo Alternativo [Pagamento recusado]- cenários descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exceção
 
 |Ator                                      |     Sistema                                                                       |
 |------------------------------------------|-----------------------------------------------------------------------------------|
