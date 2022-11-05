@@ -12,7 +12,7 @@ TIA: 32134908
 | 1. O Contratante solicita o cadastro de uma nova vaga                             |                                                       |
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga     |
 | 3. O contratante informa os dados sobre a vaga                                    |                                                       |
-|                                                                                   | 4. Analisa e armazena as informações informadas       |
+|                                                                                   | 4. Analisa e armazena as informações enviadas         |
 |                                                                                   | 5. Aprova a criação da vaga, enviando uma notificação | 
 |                                                                                   | 6. Anuncia a abertura de uma nova vaga                | 
                                    
