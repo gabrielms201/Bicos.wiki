@@ -1,4 +1,4 @@
-* [Fluxo Gabriel Gomes - Registro de Usuário](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes)
+* [~~Fluxo Gabriel Gomes - Registro de Usuário~~](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes)
 
 
 * [Fluxo Gabriel Gomes - Denúncia de perfil](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes-V2)
