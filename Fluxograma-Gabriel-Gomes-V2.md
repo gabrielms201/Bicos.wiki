@@ -4,7 +4,7 @@ TIA: 32134762
 # Caso de Uso: Denúncia de usuário
 
 
-#### ⇨ Pré-condição: Fornece a página para o preenchimento de dados
+#### ⇨ Pré-condição: Fornece a opção para solicitar uma denúncia
 
 
 |Ator                                      |     Sistema                                                                       |
