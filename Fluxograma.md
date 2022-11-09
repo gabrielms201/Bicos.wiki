@@ -1,4 +1,4 @@
-* [Fluxo Gabriel Gomes - Denúncia de usuário](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes-V2)
+* [Fluxo Gabriel Gomes - Denúncia de usuário](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Gabriel-Gomes)
 
 
 * [Fluxo Mayara Honda - Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Mayara-Honda)
