@@ -13,5 +13,5 @@ Aluno: Gabriel Augusto Ribeiro Gomes TIA: 32134762
 ![image](https://i.imgur.com/kS2CBlX.png)
 ![image](https://i.imgur.com/yA3BQ6G.png)
 ![image](https://i.imgur.com/CgPfXZY.png)
-![image](https://i.imgur.com/iJqsiP2.png)
+![image](https://i.imgur.com/f7Cfxu8.png)
 ![image](https://i.imgur.com/Fs6EIuV.png)
