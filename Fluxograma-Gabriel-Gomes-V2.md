@@ -21,7 +21,7 @@ TIA: 32134762
 
 ---
 
-### Fluxo alternativo I (Denúncia não é aprovada)
+### Fluxo alternativo I (Denúncia é cancelada)
 
 #### ⇨ Pré-condição: Fornece a opção para solicitar uma denúncia
 
