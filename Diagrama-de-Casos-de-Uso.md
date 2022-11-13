@@ -30,11 +30,11 @@
 
 Descritivo
 
-A descrição do sistema virá a partir de uma interação entre o usuário e administrador.
+A descrição do sistema virá a partir de uma interação entre o usuário, sistema e administrador.
 
 1. Objetivo do sistema
 
-• O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade etc).
+• O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade, etc).
 
 • Após o registro, o usuário terá tanto as opções de contratante como de empregado.
 
@@ -42,13 +42,15 @@ A descrição do sistema virá a partir de uma interação entre o usuário e ad
 
 • Após o preenchimento de alguma vaga, será dito aos que se candidataram a aquela vaga que eles foram recusados.
 
-• Com a contratação e confirmação do bico, o contratante irá enviar o pagamento para a bicos.
+• Com a contratação e confirmação do bico, o contratante irá enviar o pagamento para a Bicos.
 
-• O dinheiro será liberado pelos funcionários da bicos após a conclusão do serviço.
+• O dinheiro será liberado pela Bicos após a conclusão do serviço.
 
-• Caso os usuários queiram, eles poderão avaliar os serviços disponibilizados pela bicos e avaliarem ambos (contratante e usuário)
+• Caso os usuários queiram, eles poderão avaliar os serviços disponibilizados pela bicos e se avaliarem (contratante e usuário).
 
 2.0. Características do sistema
+
+• O usuário poderá se candidatar e propor um bico ao mesmo tempo.
 
 • Haverão opções de acesso e edição de perfil diferentes para o usuário apresentar o seu foco e aquilo que se enquadra em seu perfil.
 
