@@ -1,7 +1,7 @@
-[Diagrama de casos de uso](https://i.imgur.com/gx9zma0.png)
+[Diagrama de casos de uso](https://i.imgur.com/PfWl0wd.png)
 * [Cenário de negócio](https://github.com/gabrielms201/Bicos/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio)
 
-![](https://i.imgur.com/gx9zma0.png)
+![](https://i.imgur.com/UrfR2Ac.png)
 
 
 **Atores identificados:**
@@ -14,45 +14,53 @@
 
 |Ator                              |  Caso de uso     | Descrição do caso de uso                                                    |
 |----------------------------------|------------------|---------------------------------------------------------------------------- |
-| Usuário                      |  Avaliar o serviço       | O usuário vai avaliar o serviço do empregado                                                | 
-| Usuário                      |  Candidatar a um bico << extend >> Cancelar a candidatura  | O usuário vai se candidatar para prestar um serviço     | 
-| Usuário                      | Avaliar a Bicos | Irá avaliar o sistema e os atores da bicos                                                         |
-| Usuário                      | Enviar um pagamento      | Vai enviar o pagamento para a bicos (que será direcionado após a conclusão do serviço)    |
-| Usuário                      | Propor um bico (serviço) | Irá inserir as informações do serviço no site da bicos e cadastrar a vaga no sistema      |
-| Usuário                      | Registrar                | Cadastro do usuário na bicos                                                              |
-| Usuário                      | Contratar serviço   << extend >> Cancelar serviço   | O usuário contratante vai designar a vaga para o candidato escolhido |
-| Usuário                      | Receber pagamento   | Receberá o pagamento pela Bicos após o término do serviço                                      |
-| Usuário                      | Denunciar perfil    | Realizará uma denúncia a respeito de algum usuário                                             |
-| Administrador               | Analisar denúncias                 | O administrador irá analisar os perfis denunciados                               | 
-| Administrador               | Coletar dados dos serviços prestados            | Coletará dados a respeito de todos os serviços prestados            |
+| Contratante                      |  Registrar       | Cadastro do usuário na bicos                                                | 
+| Contratante                      | Propor um bico   | Registro do bico que o contratante deseja que seja realizado por um empregado, com descrições do serviço | 
+| Contratante                      | Enviar pagamento | Pagamento do serviço realizado                                              |
+| Contratante                      | <Extend> Avalia a bicos | Pode avaliar a bicos (sistema)                                       |
+| Contratante                      | <Extend> Avalia o serviço | Pode avaliar o serviço prestado e seu empregado                    |
+| Profissional Bicos               | Registrar                 | Regulamenta quem pode ou não se registrar na bicos                 | 
+| Profissional Bicos               | Propor um bico            | Regulamenta se o bico pode ou não ser cadastrado                   |
+| Profissional Bicos               | Enviar pagamento          | Realiza o pagamento do serviço ao empregado, pago pelo contratante |
+| Profissional Bicos               | Coleta dados              | Armazena os dados do serviço prestado                              |
+| Empregado                        | Registrar                 | Cadastro do usuário na bicos                                       |
+| Empregado                        | Realiza bico              | Realiza o serviço pedido pelo contratante                          |
+| Empregado                        | <Extend> Avalia a Bicos   | Pode avaliar a bicos (sistema)                                     |
+| Empregado                        | <Extend> Avalia o serviço | Pode avaliar o seu contratante                                     |
 
 ---
 
 Descritivo
 
-A descrição do sistema virá a partir de uma interação entre o usuário, sistema e administrador.
+A descrição do sistema virá a partir de uma interação entre o usuário, o sistema e o contratante.
 
 1. Objetivo do sistema
 
-• O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade, etc).
+• O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade etc).
 
-• Após o registro, o usuário terá tanto as opções de contratante como de empregado.
+• Após o pedido do cadastro do usuário os funcionários da bicos irão analisar este pedido, para diminuir a chance de fraude no sistema.
+
+• Caso o usuário seja aprovado no sistema ele terá 2 opções, se cadastrar como um contratante ou como empregado.
+
+• Caso o usuário opte por ser um contratante ele poderá divulgar bicos para serem realizados, com isso ele deverá disponibilizar o que será feito no bico, o local que será realizado, se irá prover os equipamentos necessários, dentre outros.
+
+• Caso o usuário opte por ser um empregado ele deverá primeiramente realizar um tipo de carta de apresentação, para que o contratante saiba mais a respeito do empregado, após a efetuação dessa carta, ele poderá se candidatar livremente para as vagas que escolher.
+
+• Quando o empregado se candidatar a alguma vaga, o sistema irá enviar a carta de apresentação para o contratante ter maior controle e organização sobre os candidatos.
 
 • O contratante poderá entrar em contato direto com o empregado para saber mais a respeito dele e negociar.
 
 • Após o preenchimento de alguma vaga, será dito aos que se candidataram a aquela vaga que eles foram recusados.
 
-• Com a contratação e confirmação do bico, o contratante irá enviar o pagamento para a Bicos.
+• Com a contratação e confirmação do bico, o contratante irá enviar o pagamento para a bicos.
 
-• O dinheiro será liberado pela Bicos após a conclusão do serviço.
+• O dinheiro será liberado pelos funcionários da bicos após a conclusão do serviço.
 
-• Caso os usuários queiram, eles poderão avaliar os serviços disponibilizados pela bicos e se avaliarem (contratante e usuário).
+• Caso os usuários queiram, eles poderão avaliar os serviços disponibilizados pela bicos e avaliarem ambos (contratante e usuário)
 
 2.0. Características do sistema
 
-• O usuário poderá se candidatar e propor um bico ao mesmo tempo.
-
-• Haverão opções de acesso e edição de perfil diferentes para o usuário apresentar o seu foco e aquilo que se enquadra em seu perfil.
+• Haverão opções de acesso e edição de perfil diferentes para o tipo de usuário (contratante ou empregado).
 
 • Os funcionários da bicos terão acesso livre aos perfis de usuários para manter o controle da segurança.
 
@@ -64,7 +72,7 @@ A descrição do sistema virá a partir de uma interação entre o usuário, sis
 
 • A bicos terá a ajuda de sistemas bancários e softwares para facilitar e garantir a segurança do usuário.
 
-• O sistema poderá ser configurado visualmente para se adequar ao conforto do usuário.
+• O sistema poderá ser configurado visualmente para se adequar ao conforto exigido pelo usuário.
 
 2.2. Análise do resultado
 
