@@ -32,7 +32,7 @@ Descritivo
 
 A descrição do sistema virá a partir de uma interação entre o usuário, sistema e administrador.
 
-1. Objetivo do sistema
+1.0. Objetivo do sistema
 
 • O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade, etc).
 
