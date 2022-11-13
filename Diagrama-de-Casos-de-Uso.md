@@ -30,19 +30,11 @@
 
 Descritivo
 
-A descrição do sistema virá a partir de uma interação entre o usuário, o sistema e o contratante.
+A descrição do sistema virá a partir de uma interação entre o usuário e administrador.
 
 1. Objetivo do sistema
 
 • O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade etc).
-
-• Após o pedido do cadastro do usuário os funcionários da bicos irão analisar este pedido, para diminuir a chance de fraude no sistema.
-
-• Caso o usuário seja aprovado no sistema ele terá 2 opções, se cadastrar como um contratante ou como empregado.
-
-• Caso o usuário opte por ser um contratante ele poderá divulgar bicos para serem realizados, com isso ele deverá disponibilizar o que será feito no bico, o local que será realizado, se irá prover os equipamentos necessários, dentre outros.
-
-• Caso o usuário opte por ser um empregado ele deverá primeiramente realizar um tipo de carta de apresentação, para que o contratante saiba mais a respeito do empregado, após a efetuação dessa carta, ele poderá se candidatar livremente para as vagas que escolher.
 
 • Quando o empregado se candidatar a alguma vaga, o sistema irá enviar a carta de apresentação para o contratante ter maior controle e organização sobre os candidatos.
 
