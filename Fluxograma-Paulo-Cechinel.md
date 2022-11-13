@@ -19,12 +19,10 @@ Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do
 
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
-|                                                                                   |1. Pede ao candidato passar suas informações   | 
-|2. Informa suas capacidades e dados pessoais                                       |                                               | 
-|                                                                                   |3. Associa seus dados com vagas semelhantes ao seu perfil|
-|4. Se candidata as vagas de interesse                                              |4. Envia as informações do candidato para o contratante| 
-|                                                                                   |                                               | 
-|5. Informa ao candidato a reprovação                                               |                                               | 
-|                                                                                   |6. Mostra que o candidato está reprovado para o serviço| 
+|                                                                                   |1. Pede ao candidato passar suas informações   |
+| 2. Informa suas capacidades e dados pessoais                                      |                                               |
+|                                                                                   |3. Associa seus dados com vagas semelhantes ao seu perfil|                                                                                   |                                                                                   |4. Envia as informações do candidato para o contratante|                                               |                                                                     |5. Contratante aprova o candidato e o sistema informa que o candidato foi aprovado|
+| 6. Entra em contato com o contratante                                             |                                                 |
+|                                                                                   | 7. Fecha a vaga para o público e informa aos demais candidatos a reprovação|
 
 #### ⇨ Pós-condição: Encerra o procedimento
