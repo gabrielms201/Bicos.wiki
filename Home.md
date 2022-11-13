@@ -12,6 +12,8 @@ Uma iniciativa da empresa Antedeguemon™
 
 * [Diagrama de casos de uso](https://github.com/gabrielms201/Bicos/wiki/Diagrama-de-Casos-de-Uso)
 
+* [Diagrama de casos de uso atualizado](https://github.com/gabrielms201/Bicos/wiki/Diagrama-de-Casos-de-Uso)
+
 * [Fluxo](https://github.com/gabrielms201/Bicos/wiki/Fluxograma)
 
 * [Protótipos de Telas](https://github.com/gabrielms201/Bicos/wiki/Prototipos-de-telas-do-sistema)
