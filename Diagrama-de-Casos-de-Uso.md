@@ -15,12 +15,12 @@
 |Ator                              |  Caso de uso     | Descrição do caso de uso                                                    |
 |----------------------------------|------------------|---------------------------------------------------------------------------- |
 | Usuário                      |  Avaliar o serviço       | Cadastro do usuário na bicos                                                | 
-| Usuário                      |  Candidatar a um bico <<extend>> Cancelar a candidatura  | Registro do bico que o contratante deseja que seja realizado por um empregado, com descrições do serviço | 
+| Usuário                      |  Candidatar a um bico << extend >> Cancelar a candidatura  | Registro do bico que o contratante deseja que seja realizado por um empregado, com descrições do serviço | 
 | Usuário                      | Avaliar a Bicos | Pagamento do serviço realizado                                              |
 | Usuário                      | Enviar um pagamento | Pode avaliar a bicos (sistema)                                       |
 | Usuário                      | Propor um bico (serviço) | Pode avaliar o serviço prestado e seu empregado                    |
 | Usuário                        | Registrar                 | Cadastro do usuário na bicos                                       |
-| Usuário                        | Contratar serviço   <<extend>> Cancelar serviço          | Realiza o serviço pedido pelo contratante                          |
+| Usuário                        | Contratar serviço   << extend >> Cancelar serviço          | Realiza o serviço pedido pelo contratante                          |
 | Usuário                        | Receber pagamento   | Pode avaliar a bicos (sistema)                                     |
 | Usuário                        | Denunciar perfil | Pode avaliar o seu contratante                                     |
 
