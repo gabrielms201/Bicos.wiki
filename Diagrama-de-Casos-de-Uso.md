@@ -36,7 +36,7 @@ A descrição do sistema virá a partir de uma interação entre o usuário e ad
 
 • O usuário irá abrir o site da bicos para se registrar e inserir as informações requisitadas (Nome, RG, Idade etc).
 
-• Quando o empregado se candidatar a alguma vaga, o sistema irá enviar a carta de apresentação para o contratante ter maior controle e organização sobre os candidatos.
+• Após o registro, o usuário terá tanto as opções de contratante como de empregado.
 
 • O contratante poderá entrar em contato direto com o empregado para saber mais a respeito dele e negociar.
 
@@ -50,7 +50,7 @@ A descrição do sistema virá a partir de uma interação entre o usuário e ad
 
 2.0. Características do sistema
 
-• Haverão opções de acesso e edição de perfil diferentes para o tipo de usuário (contratante ou empregado).
+• Haverão opções de acesso e edição de perfil diferentes para o usuário apresentar o seu foco e aquilo que se enquadra em seu perfil.
 
 • Os funcionários da bicos terão acesso livre aos perfis de usuários para manter o controle da segurança.
 
@@ -62,7 +62,7 @@ A descrição do sistema virá a partir de uma interação entre o usuário e ad
 
 • A bicos terá a ajuda de sistemas bancários e softwares para facilitar e garantir a segurança do usuário.
 
-• O sistema poderá ser configurado visualmente para se adequar ao conforto exigido pelo usuário.
+• O sistema poderá ser configurado visualmente para se adequar ao conforto do usuário.
 
 2.2. Análise do resultado
 
