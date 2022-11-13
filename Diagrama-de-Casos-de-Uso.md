@@ -14,20 +14,17 @@
 
 |Ator                              |  Caso de uso     | Descrição do caso de uso                                                    |
 |----------------------------------|------------------|---------------------------------------------------------------------------- |
-| Usuário                      |  Avaliar o serviço       | Cadastro do usuário na bicos                                                | 
-| Usuário                      |  Candidatar a um bico << extend >> Cancelar a candidatura  | Registro do bico que o contratante deseja que seja realizado por um empregado, com descrições do serviço | 
-| Usuário                      | Avaliar a Bicos | Pagamento do serviço realizado                                              |
-| Usuário                      | Enviar um pagamento | Pode avaliar a bicos (sistema)                                       |
-| Usuário                      | Propor um bico (serviço) | Pode avaliar o serviço prestado e seu empregado                    |
-| Usuário                        | Registrar                 | Cadastro do usuário na bicos                                       |
-| Usuário                        | Contratar serviço   << extend >> Cancelar serviço          | Realiza o serviço pedido pelo contratante                          |
-| Usuário                        | Receber pagamento   | Pode avaliar a bicos (sistema)                                     |
-| Usuário                        | Denunciar perfil | Pode avaliar o seu contratante                                     |
-
-| Administrador               | Registrar                 | Regulamenta quem pode ou não se registrar na bicos                 | 
-| Administrador               | Propor um bico            | Regulamenta se o bico pode ou não ser cadastrado                   |
-| Administrador               | Enviar pagamento          | Realiza o pagamento do serviço ao empregado, pago pelo contratante |
-| Administrador               | Coleta dados              | Armazena os dados do serviço prestado                              |
+| Usuário                      |  Avaliar o serviço       | O usuário vai avaliar o serviço do empregado                                                | 
+| Usuário                      |  Candidatar a um bico << extend >> Cancelar a candidatura  | O usuário vai se candidatar para prestar um serviço     | 
+| Usuário                      | Avaliar a Bicos | Irá avaliar o sistema e os atores da bicos                                                         |
+| Usuário                      | Enviar um pagamento      | Vai enviar o pagamento para a bicos (que será direcionado após a conclusão do serviço)    |
+| Usuário                      | Propor um bico (serviço) | Irá inserir as informações do serviço no site da bicos e cadastrar a vaga no sistema      |
+| Usuário                      | Registrar                | Cadastro do usuário na bicos                                                              |
+| Usuário                      | Contratar serviço   << extend >> Cancelar serviço   | O usuário contratante vai designar a vaga para o candidato escolhido |
+| Usuário                      | Receber pagamento   | Receberá o pagamento pela Bicos após o término do serviço                                      |
+| Usuário                      | Denunciar perfil    | Realizará uma denúncia a respeito de algum usuário                                             |
+| Administrador               | Analisar denúncias                 | O administrador irá analisar os perfis denunciados                               | 
+| Administrador               | Coletar dados dos serviços prestados            | Coletará dados a respeito de todos os serviços prestados            |
 
 ---
 
