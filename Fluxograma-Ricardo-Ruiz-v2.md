@@ -27,7 +27,7 @@ Ao passar por todas as etapas do cadastro do bico, o usuário deve ter o seu bic
 |------------------------------------------|--------------------------------------------------------------------------------------------------       |
 | 1. O Contratante solicita o cadastro de uma nova vaga                             |                                                                |
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga              |
-| 3. O contratante informa os dados quem compoe uma vaga inválida                           |                                                                |
+| 3. O contratante informa os dados quem compõem uma vaga inválida                  |                                                                |
 |                                                                                   | 4. Envia os dados da vaga para um funcionário analisar         |
 |                                                                                   | 5. Cancela a criação da vaga, e exibe o motivo do cancelamento |                           
 #### ⇨ Pós condição: Encerra o procedimento
