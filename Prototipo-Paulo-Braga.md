@@ -2,7 +2,7 @@
 # 1- Resumo sobre o empregado
 Na 1º vez do acesso a essa área o empregado vai inserir alguns dados sobre o perfil dele
 
-![image](https://user-images.githubusercontent.com/88861376/193496685-635911bb-4d58-4f15-8470-3a9423fb212f.png)
+![image](https://user-images.githubusercontent.com/88861376/201504715-cab53040-8a90-4917-a5e7-574626dc62d4.png)
 
 ---
 
