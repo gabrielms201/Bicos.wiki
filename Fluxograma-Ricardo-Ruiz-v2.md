@@ -19,8 +19,8 @@ TIA: 32134908
 
 Esse fluxo representa a realização de uma proposta de bico realizada por um contratante, seguindo o caminho feliz:
 Ao passar por todas as etapas do cadastro do bico, o usuário deve ter o seu bico aprovado
----
 
+---
 ### Fluxo alternativo I [Ator propõe uma vaga inválida] (cenários que descrevem formas alternativas de comportamento do sistema, ou pode descrever falhas ou casos de exeção)
 #### ⇨ Pré condição: Perguntar ao contratante se ele quer abrir um bico   
 |Ator                                      |     Sistema                                                                                             |
