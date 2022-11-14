@@ -3,13 +3,13 @@
 Aluno: Ricardo Gabriel Marques dos Santos Ruiz
 TIA: 32134908
 
-# Caso de Uso: Propor um bico
+# Caso de Uso: Propor um serviço
 
 ### Fluxo principal (caminho feliz: sequência de passos do cenário que leva o ator(es) atingir a meta)
 #### ⇨ Pré condição: Perguntar ao contratante se ele quer abrir um bico
 |Ator                                      |     Sistema                                                                                             |
 |------------------------------------------|------------------------------------------------------------------------------------------------         |
-| 1. O Contratante solicita o cadastro de uma nova vaga                             |                                                                |
+| 1. O Contratante solicita o cadastro de uma nova vaga de serviço                             |                                                                |
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga              |
 | 3. O contratante informa os dados sobre a vaga                                    |                                                                |
 |                                                                                   | 4. Envia os dados da vaga para um funcionário analisar         |
@@ -25,7 +25,7 @@ Ao passar por todas as etapas do cadastro do bico, o usuário deve ter o seu bic
 #### ⇨ Pré condição: Perguntar ao contratante se ele quer abrir um bico   
 |Ator                                      |     Sistema                                                                                             |
 |------------------------------------------|--------------------------------------------------------------------------------------------------       |
-| 1. O Contratante solicita o cadastro de uma nova vaga                             |                                                                |
+| 1. O Contratante solicita o cadastro de uma nova vaga de serviço                          |                                                                |
 |                                                                                   | 2. O sistema solicita as informações sobre a vaga              |
 | 3. O contratante informa os dados sobre a vaga                                    |                                                                |
 |                                                                                   | 4. Envia os dados da vaga para um funcionário analisar         |
