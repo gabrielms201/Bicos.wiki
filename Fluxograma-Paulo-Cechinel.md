@@ -25,8 +25,7 @@ Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do
 | 2. Informa suas capacidades e dados pessoais                                      |                                               |
 |                                                                                   |3. Associa seus dados com vagas semelhantes ao seu perfil|                                                                                   
 | 4.Se candidata na vaga de interesse                                               |                                               |                                               
-|                                                                                   |5. O sistema informa que o candidato foi reprovado|
-| 6. Entra em contato com o contratante                                             |                                                 |
-|                                                                                   | 7. Fecha a vaga para o público e informa aos demais candidatos a reprovação|
-*>><>*
+|                                                                                   |5. O sistema informa que o candidato foi recusado|
+|                                                                                   |6. Fecha a vaga para o candidato recusado      |
+
 #### ⇨ Pós-condição: Encerra o procedimento
