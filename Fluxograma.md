@@ -7,8 +7,6 @@
 * [Fluxo Paulo Braga - Candidatar a um bico](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Paulo-Cechinel)
 
 
-* [~~Fluxo Ricardo Ruiz - Propõe o Bico~~](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Ricardo-Ruiz)
+* [Fluxo Ricardo Ruiz - Propõe o Bico](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Ricardo-Ruiz)
 
-
-* [Fluxo Ricardo Ruiz - V2](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Ricardo-Ruiz-v2)
 
