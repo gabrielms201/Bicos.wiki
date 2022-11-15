@@ -1,5 +1,5 @@
 
-# 1- Resumo sobre o empregado
+# 1- Currículo e complemento de informações do usuário
 Na 1º vez do acesso a essa área o empregado vai inserir alguns dados sobre o perfil dele
 
 ![image](https://user-images.githubusercontent.com/88861376/201504715-cab53040-8a90-4917-a5e7-574626dc62d4.png)
