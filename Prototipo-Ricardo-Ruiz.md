@@ -16,12 +16,12 @@ Para um contratante propor um bico, é necessário que o usuário esteja na tela
 ## 2a- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico.
 
-![](https://i.imgur.com/e15UkmN.png)
+![](https://i.imgur.com/AeY2aGk.png)
 
 ## 3a- Tela de confirmação da solicitação
 Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
 
-![](https://i.imgur.com/zufxvQQ.png)
+![](https://i.imgur.com/NeJNwEE.png)
 
 
 ## 4a - Aprovação do bico
@@ -61,4 +61,4 @@ Após a confirmação da solicitação, será notificado ao usuário se o bico f
 ## 5a- Status do bico
 Esse é o caso de reprovação: Caso o bico proposto for cancelado, o stauts do mesmo ficará como "Cancelado"
 
-![](https://i.imgur.com/aFQFwm6.png)
+![](https://i.imgur.com/ecIqzPQ.png)
