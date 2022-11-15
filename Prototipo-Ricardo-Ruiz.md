@@ -24,6 +24,7 @@ Com a finalização da proposta do bico, o contratante é notificado que o a sol
 
 ## 4a - Aprovação do bico
 Após a confirmação da solicitação, será notificado ao usuário se o bico foi aprovado:
+
 ![](https://i.imgur.com/npDnSd2.png)
 
 ## 5a- Status do bico
