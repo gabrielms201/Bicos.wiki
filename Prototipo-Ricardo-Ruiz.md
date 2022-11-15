@@ -7,32 +7,28 @@ Foi feito o protótipo de telas utilizando o [figma](https://www.figma.com/) par
 
 Segue abaixo a descrição do protótipo:
 
-# 1- Meus bicos
+
+# 1 - Fluxo Principal
+## 1a- Meus bicos
 Para um contratante propor um bico, é necessário que o usuário esteja na tela "Meus Bicos", onde todas as propostas de bicos feitas pelo contratante serão exibidas
-<p align="center">
-  <img width="775" height="1386" src="https://i.imgur.com/sTaCA2z.png">
-</p>
+![](https://i.imgur.com/sTaCA2z.png)
 
-# 2- Descrever o bico
+## 2a- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico.
-<p align="center">
-  <img width="770" height="1390" src="https://i.imgur.com/e15UkmN.png">
-</p>
+![](https://i.imgur.com/e15UkmN.png)
 
-# 3- Tela de confirmação da solicitação
+## 3a- Tela de confirmação da solicitação
 Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
-<p align="center">
-  <img width="734" height="1384" src="https://i.imgur.com/zufxvQQ.png">
-</p>
+![](https://i.imgur.com/zufxvQQ.png)
 
-# 4- Fluxo principal
-Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará como "Aguardando" (ou seja, aguardando por um prestador de serviço)
-<p align="center">
-  <img width="770" height="1390" src="https://i.imgur.com/HWFz5Jh.png">
-</p>
 
-# 5- Fluxo alternativo
-Esse é o fluxo alternativo: essa tela representa o resultado de um bico não aprovado pela Bicos após a análise dos profissionais bicos
-<p align="center">
-  <img width="713" height="1352" src="https://i.imgur.com/0qsaDJ8.png">
-</p>
+## 4a - Aprovação do bico
+Após a confirmação da solicitação, será notificado ao usuário se o bico foi aprovado:
+![](https://i.imgur.com/npDnSd2.png)
+
+## 5a- Status do bico
+Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará como "Aguardando um prestador"
+![](https://i.imgur.com/HWFz5Jh.png")
+
+# 2- Fluxo alternativo
+![](https://i.imgur.com/0qsaDJ8.png)
