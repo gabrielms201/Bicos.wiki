@@ -1,4 +1,4 @@
-# Protótipo de telas : Propor um bico
+# Protótipo de telas : Propor um bico (serviço)
 
 Aluno: Ricardo Gabriel Marques dos Santos Ruiz TIA: 32134908
 
