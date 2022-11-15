@@ -11,6 +11,7 @@ Segue abaixo a descrição do protótipo:
 # 1 - Fluxo Principal
 ## 1a- Meus bicos
 Para um contratante propor um bico, é necessário que o usuário esteja na tela "Meus Bicos", onde todas as propostas de bicos feitas pelo contratante serão exibidas
+
 ![](https://i.imgur.com/UV8cjxy.png)
 
 ## 2a- Descrever o bico
@@ -32,7 +33,7 @@ Após a confirmação da solicitação, será notificado ao usuário se o bico f
 ## 5a- Status do bico
 Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará como "Aguardando um prestador"
 
-![](https://i.imgur.com/HWFz5Jh.png")
+![](https://i.imgur.com/ecIqzPQ.png)
 
 # 2- Fluxo alternativo
 
@@ -53,12 +54,12 @@ Com a finalização da proposta do bico, o contratante é notificado que o a sol
 ![](https://i.imgur.com/NeJNwEE.png)
 
 
-## 4a - Cancelamento do bico
+## 4b - Cancelamento do bico
 Após a confirmação da solicitação, será notificado ao usuário se o bico foi aprovado:
 
 ![](https://i.imgur.com/w78eMxH.png)
 
-## 5a- Status do bico
+## 5b- Status do bico
 Esse é o caso de reprovação: Caso o bico proposto for cancelado, o stauts do mesmo ficará como "Cancelado"
 
-![](https://i.imgur.com/ecIqzPQ.png)
+![](https://i.imgur.com/aWVL1ur.png)
