@@ -36,4 +36,28 @@ Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará
 
 # 2- Fluxo alternativo
 
-![](https://i.imgur.com/0qsaDJ8.png)
+## 2a- Meus bicos
+Para um contratante propor um bico, é necessário que o usuário esteja na tela "Meus Bicos", onde todas as propostas de bicos feitas pelo contratante serão exibidas
+
+![](https://i.imgur.com/bKSNfsq.png)
+
+## 2b- Descrever o bico
+Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico. Para chegar nesse fluxo alternativo, o usuário deve digitar um bico que é inválido:
+
+![](https://i.imgur.com/9VfCucm.png)
+
+## 3b- Tela de confirmação da solicitação
+Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
+
+![](https://i.imgur.com/leAxr2u.png)
+
+
+## 4a - Cancelamento do bico
+Após a confirmação da solicitação, será notificado ao usuário se o bico foi aprovado:
+
+![](https://i.imgur.com/w78eMxH.png)
+
+## 5a- Status do bico
+Esse é o caso "triste": Caso o bico proposto for cancelado, o stauts do mesmo ficará como "Cancelado"
+
+![](https://i.imgur.com/eSlhgYp.png)
