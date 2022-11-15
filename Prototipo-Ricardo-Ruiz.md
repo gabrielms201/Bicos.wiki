@@ -44,7 +44,8 @@ Para um contratante propor um bico, é necessário que o usuário esteja na tela
 ## 2b- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico. Para chegar nesse fluxo alternativo, o usuário deve digitar um bico que é inválido:
 
-![](https://i.imgur.com/kmPZ63E.png)
+
+![](https://i.imgur.com/AeY2aGk.png)
 
 ## 3b- Tela de confirmação da solicitação
 Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
