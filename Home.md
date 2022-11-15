@@ -14,4 +14,6 @@ Uma iniciativa da empresa Antedeguemon™
 
 * [Fluxo](https://github.com/gabrielms201/Bicos/wiki/Fluxograma)
 
+* [Diagrama de classes](https://github.com/gabrielms201/Bicos/wiki/Diagrama-de-classes)
+
 * [Protótipos de Telas](https://github.com/gabrielms201/Bicos/wiki/Prototipos-de-telas-do-sistema)
