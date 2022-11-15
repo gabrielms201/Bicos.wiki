@@ -11,7 +11,7 @@ Segue abaixo a descrição do protótipo:
 # 1 - Fluxo Principal
 ## 1a- Meus bicos
 Para um contratante propor um bico, é necessário que o usuário esteja na tela "Meus Bicos", onde todas as propostas de bicos feitas pelo contratante serão exibidas
-![](https://i.imgur.com/sTaCA2z.png)
+![](https://i.imgur.com/UV8cjxy.png)
 
 ## 2a- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico.
@@ -44,12 +44,12 @@ Para um contratante propor um bico, é necessário que o usuário esteja na tela
 ## 2b- Descrever o bico
 Após escolher propor um bico, o usuário será levado para uma tela onde é solicitado o preenchimento dos dados sobre o bico. Para chegar nesse fluxo alternativo, o usuário deve digitar um bico que é inválido:
 
-![](https://i.imgur.com/9VfCucm.png)
+![](https://i.imgur.com/kmPZ63E.png)
 
 ## 3b- Tela de confirmação da solicitação
 Com a finalização da proposta do bico, o contratante é notificado que o a solicitação foi criada com sucesso, e que o seu bico será analizado
 
-![](https://i.imgur.com/leAxr2u.png)
+![](https://i.imgur.com/NeJNwEE.png)
 
 
 ## 4a - Cancelamento do bico
