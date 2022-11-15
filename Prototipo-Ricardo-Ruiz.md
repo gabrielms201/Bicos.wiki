@@ -58,6 +58,6 @@ Após a confirmação da solicitação, será notificado ao usuário se o bico f
 ![](https://i.imgur.com/w78eMxH.png)
 
 ## 5a- Status do bico
-Esse é o caso "triste": Caso o bico proposto for cancelado, o stauts do mesmo ficará como "Cancelado"
+Esse é o caso de reprovação: Caso o bico proposto for cancelado, o stauts do mesmo ficará como "Cancelado"
 
-![](https://i.imgur.com/eSlhgYp.png)
+![](https://i.imgur.com/aFQFwm6.png)
