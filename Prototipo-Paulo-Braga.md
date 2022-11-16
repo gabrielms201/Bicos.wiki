@@ -35,7 +35,7 @@ Aqui o user vai ter em mão o estado da sua candidatura em algum bico
 # 6- Dados da vaga + opção de cancelamento da candidatura
 O sistema perguntará se o usuário tem certeza de sua decisão
 
-![image](https://user-images.githubusercontent.com/88861376/202059258-4bc61c99-3ca7-4a71-bcf7-1c2ce4032eee.png)
+![image](https://user-images.githubusercontent.com/88861376/202059335-1d1d971d-8609-425c-a16d-44643088f243.png)
 
 ---
 
