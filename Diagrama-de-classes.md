@@ -1,5 +1,13 @@
 # Diagrama de Classes
-![image](https://i.imgur.com/RmfRnH6.png)
+## Feito com base nos seguintes itens
+* [Diagrama de casos de uso](https://github.com/gabrielms201/Bicos/wiki/Diagrama-de-Casos-de-Uso)
+
+* [Fluxo](https://github.com/gabrielms201/Bicos/wiki/Fluxograma)
+
+* [Protótipos de Telas](https://github.com/gabrielms201/Bicos/wiki/Prototipos-de-telas-do-sistema)
+
+# Diagrama
+![image](https://i.imgur.com/nI5YxcU.png)
 
 # Dicionário
 ## Conta(Usuário)[Pai] & Candidato[Filho] & Contratante[Filho]
