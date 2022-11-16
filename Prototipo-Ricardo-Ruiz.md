@@ -37,7 +37,7 @@ Esse é o caso feliz: Caso o bico proposto for aceito, o stauts do mesmo ficará
 
 # 2- Fluxo alternativo
 
-## 2a- Meus bicos
+## 2b- Meus bicos
 Para um contratante propor um bico, é necessário que o usuário esteja na tela "Meus Bicos", onde todas as propostas de bicos feitas pelo contratante serão exibidas
 
 ![](https://i.imgur.com/bKSNfsq.png)
