@@ -25,3 +25,14 @@
 |Experiência profissional                  | Experiência profissional do usuário|
 |Idiomas                                   |Idiomas que o usuário possui conhecimento|
 
+## Serviço(Bico)
+| Atributos                                | Descrição            |
+|------------------------------------------|----------------------|
+| Título                                   | Nome do serviço     |
+| Categoria                                | Categoria que o serviço faz parte|
+| Descrição                                | Descrição sobre o serviço  |
+| Anexos                                   | Anexos relacionados ao serviço      |
+| Valor                                    | Valor que o contratado irá receber|
+| Data de Realização                        | Data que o serviço foi realizado|
+
+
