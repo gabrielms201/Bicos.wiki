@@ -1,6 +1,6 @@
 
 # 1- Candidatura e complemento de informações do usuário
-Na 1º vez do acesso a essa área o empregado vai inserir alguns dados sobre o perfil dele
+Na 1º vez do acesso a essa área o usuário vai inserir alguns dados sobre o perfil dele
 
 ![image](https://user-images.githubusercontent.com/88861376/202058476-9ce9f890-8535-4fd7-b621-d1d3c0679ac1.png)
 
@@ -35,7 +35,7 @@ Aqui o user vai ter em mão o estado da sua candidatura em algum bico
 # 6- Dados da vaga + opção de cancelamento da candidatura
 O sistema perguntará se o usuário tem certeza de sua decisão
 
-![image](https://user-images.githubusercontent.com/88861376/202059182-edd69ef4-1acf-491f-b383-40a2e93cf6f3.png)
+![image](https://user-images.githubusercontent.com/88861376/202059258-4bc61c99-3ca7-4a71-bcf7-1c2ce4032eee.png)
 
 ---
 
