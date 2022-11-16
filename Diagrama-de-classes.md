@@ -25,7 +25,7 @@
 |Experiência profissional                  | Experiência profissional do usuário|
 |Idiomas                                   |Idiomas que o usuário possui conhecimento|
 
-## Serviço(Bico)
+## Serviço(Bico)[Pai] & ServiçoProposto[Filho] & ServiçoCandidatado[Filho]
 | Atributos                                | Descrição            |
 |------------------------------------------|----------------------|
 | Título                                   | Nome do serviço     |
@@ -34,5 +34,38 @@
 | Anexos                                   | Anexos relacionados ao serviço      |
 | Valor                                    | Valor que o contratado irá receber|
 | Data de Realização                        | Data que o serviço foi realizado|
+
+## Pagamento
+| Atributos                                | Descrição            |
+|------------------------------------------|----------------------|
+| FormaPgto                                | Forma de pagamento: ex: cartão, boleto...   |
+| DataPgto                                 | Data que o pagamento foi feito|
+| Valor                                    | Valor a ser pago  |
+| ValorCalculado                           |    |
+| Detalhes                                 | Detalhes do pagamento|
+
+## Avaliação
+| Atributos                                | Descrição            |
+|------------------------------------------|----------------------|
+| Nota                                     | Nota que o usuário atribui ao serviço |
+| Motivo                                   | Motivo da nota que foi atribuída|
+
+## Funcionário
+| Atributos                                | Descrição            |
+|------------------------------------------|----------------------|
+| CodigoDeRegistro                         | Código do funcionário na empresa |
+
+## Denúncia
+| Atributos                                | Descrição            |
+|------------------------------------------|----------------------|
+| Usuário                                  | Nome do usuário denunciado     |
+| Data                                     | Data que a denúncia foi criada|
+| Motivo                                   | Motivo da denúncia |
+| Descrição                                | Descrição mais detalhada do motivo |
+| Status                                   | Denúncia aprovada ou reprovada|
+
+
+
+
 
 
