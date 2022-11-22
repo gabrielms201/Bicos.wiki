@@ -7,7 +7,7 @@
 * [Protótipos de Telas](https://github.com/gabrielms201/Bicos/wiki/Prototipos-de-telas-do-sistema)
 
 # Diagrama
-![image](https://i.imgur.com/nI5YxcU.png)
+![image](https://i.imgur.com/k6GwMxz.png)
 
 # Dicionário
 ## Conta(Usuário)[Pai] & Candidato[Filho] & Contratante[Filho]
