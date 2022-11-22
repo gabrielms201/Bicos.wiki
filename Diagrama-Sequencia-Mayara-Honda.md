@@ -1,15 +1,15 @@
-# Caso de uso: Envia Pagamento
--------------------------------------------------------------------------------------------
+## Caso de uso: Envia Pagamento
 
 
-[Fluxo Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Mayara-Honda)
 
-[Protótipo Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Mayara-Honda)
+link: [Fluxo Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Fluxograma-Mayara-Honda)
+
+link: [Protótipo Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Mayara-Honda)
 
 
---------------------------------------------------------------------------------------------
 
-## Diagrama de Sequência
+
+## Diagrama de Sequência - Envia Pagamento
 
 
 
