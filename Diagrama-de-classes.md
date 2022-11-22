@@ -49,7 +49,7 @@
 | FormaPgto                                | Forma de pagamento: ex: cartão, boleto...   |
 | DataPgto                                 | Data que o pagamento foi feito|
 | Valor                                    | Valor a ser pago  |
-| ValorCalculado                           |    |
+| ValorCalculado                           | Valor que foi calculado   |
 | Detalhes                                 | Detalhes do pagamento|
 
 ## Avaliação
