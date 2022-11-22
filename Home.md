@@ -17,3 +17,5 @@ Uma iniciativa da empresa Antedeguemon™
 * [Protótipos de Telas](https://github.com/gabrielms201/Bicos/wiki/Prototipos-de-telas-do-sistema)
 
 * [Diagrama de Classes de Domínio](https://github.com/gabrielms201/Bicos/wiki/Diagrama-de-classes)
+
+* [Diagramas de Sequência](https://github.com/gabrielms201/Bicos/wiki/Diagramas-de-Sequ%C3%AAncia)
