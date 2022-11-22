@@ -1,1 +1,1 @@
-a
+[Diagrama Gabriel Gomes - Denúncia de Usuário](https://github.com/gabrielms201/Bicos/wiki/Prototipo-Gabriel-Gomes)
