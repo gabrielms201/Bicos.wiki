@@ -48,8 +48,8 @@
 |------------------------------------------|----------------------|
 | FormaPgto                                | Forma de pagamento: ex: cartão, boleto...   |
 | DataPgto                                 | Data que o pagamento foi feito|
-| Valor                                    | Valor a ser pago  |
-| ValorCalculado                           | Valor que foi calculado   |
+| Valor                                    | Valor do serviço |
+| ValorCalculado                           | Valor calculado após escolha do pagamento, exemplo: parcelas possuem juros acima do valor|
 | Detalhes                                 | Detalhes do pagamento|
 
 ## Avaliação
