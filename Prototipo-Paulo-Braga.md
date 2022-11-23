@@ -1,33 +1,32 @@
+# 1º Acesso do usuário para a procura de vagas
 
-# 1- Candidatura e complemento de informações do usuário
-Na 1º vez do acesso a essa área o usuário vai inserir alguns dados sobre o perfil dele
+# 1 - O sistema perguntará se o usuário quer alterar o currículo
 
-![image](https://user-images.githubusercontent.com/88861376/202058476-9ce9f890-8535-4fd7-b621-d1d3c0679ac1.png)
+![image](https://user-images.githubusercontent.com/88861376/203463619-9e985bb4-45f7-4340-8bf3-5be8c299f801.png)
 
 ---
 
 # 2- Candidatura nos bicos
-Aqui o user vai ter em mão o estado da sua candidatura em algum bico
-
-![image](https://user-images.githubusercontent.com/88861376/202058660-7fb671c6-65f4-4303-83df-45ccad5a26a8.png)
+Aqui o user verá as vagas disponíveis e o estado de sua candidatura
+![image](https://user-images.githubusercontent.com/88861376/203463628-56669574-c700-43e7-912c-121ccac0b628.png)
 
 ---
 
 # 3- Dados da vaga
 
-![image](https://user-images.githubusercontent.com/88861376/202058743-841456d0-aeec-47dd-ba21-8afc4d5f2d35.png)
+![image](https://user-images.githubusercontent.com/88861376/203463646-c806f410-e3cb-4bb2-b86a-7a018237686a.png)
 
 ---
 
 # 4- Dados da vaga + opção de cancelamento da candidatura
 O sistema perguntará se o usuário tem certeza de sua decisão
 
-![image](https://user-images.githubusercontent.com/88861376/202059335-1d1d971d-8609-425c-a16d-44643088f243.png)
+![image](https://user-images.githubusercontent.com/88861376/203463670-2a8e3169-9533-4df2-a349-73a96605a3f6.png)
 
 ---
 
 # 5- Direcionamento para as vagas disponíveis
 Após o cancelamento (ou o usuário opte por não cancelar a candidatura) o sistema direcionará o usuário para as vagas disponíveis
 
-![image](https://user-images.githubusercontent.com/88861376/202059050-1809b11a-86a1-4061-b9c8-51961c89b921.png)
+![image](https://user-images.githubusercontent.com/88861376/203463694-948b3cbc-ea39-4171-9b5d-c5e8d7a21dab.png)
 
