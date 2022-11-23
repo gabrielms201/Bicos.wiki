@@ -1,4 +1,3 @@
-# 1º Acesso do usuário para a procura de vagas
 
 # 1- Candidatura nos bicos
 Aqui o user verá as vagas disponíveis e o estado de sua candidatura
