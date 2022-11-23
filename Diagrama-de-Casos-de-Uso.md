@@ -15,12 +15,12 @@
 |Ator                              |  Caso de uso     | Descrição do caso de uso                                                    |
 |----------------------------------|------------------|---------------------------------------------------------------------------- |
 | Usuário                      |  Avaliar o serviço       | O usuário vai avaliar o serviço do empregado                                                | 
-| Usuário                      |  Candidatar a um serviço << extend >> Cancelar a candidatura  | O usuário vai se candidatar para prestar um serviço     | 
+| Usuário                      |  Candidatar a um serviço O usuário vai se candidatar para prestar um serviço     | 
 | Usuário                      | Avaliar a Bicos | Irá avaliar o sistema e os atores da bicos                                                         |
 | Usuário                      | Enviar um pagamento      | Vai enviar o pagamento para a bicos (que será direcionado após a conclusão do serviço)    |
-| Usuário                      | Propor um bico (serviço) | Irá inserir as informações do serviço no site da bicos e cadastrar a vaga no sistema      |
+| Usuário                      | Propor um Serviço | Irá inserir as informações do serviço no site da bicos e cadastrar a vaga no sistema      |
 | Usuário                      | Registrar                | Cadastro do usuário na bicos                                                              |
-| Usuário                      | Contratar serviço   << extend >> Cancelar serviço   | O usuário contratante vai designar a vaga para o candidato escolhido |
+| Usuário                      | Efetivar candidato | O usuário contratante vai designar a vaga para o candidato escolhido |
 | Usuário                      | Receber pagamento   | Receberá o pagamento pela Bicos após o término do serviço                                      |
 | Usuário                      | Denunciar perfil    | Realizará uma denúncia a respeito de algum usuário                                             |
 | Administrador               | Analisar denúncias                 | O administrador irá analisar os perfis denunciados                               | 
