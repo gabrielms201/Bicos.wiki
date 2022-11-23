@@ -10,7 +10,7 @@
 ![image](https://i.imgur.com/caQwSXl.png)
 
 # Dicionário
-## Conta(Usuário)[Pai] & Candidato[Filho] & Contratante[Filho]
+## Conta(Usuário)
 | Atributos                                | Descrição            |
 |------------------------------------------|----------------------|
 | Nome                                     | Nome do usuário      |
