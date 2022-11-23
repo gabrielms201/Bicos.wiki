@@ -1,4 +1,4 @@
-[Diagrama Gabriel Gomes - Denúncia de Usuário](https://github.com/gabrielms201/Bicos/wiki/Diagrama-Gabriel-Gomes)
+[Diagrama Sequência - Gabriel Gomes - Denúncia de Usuário](https://github.com/gabrielms201/Bicos/wiki/Diagrama-Gabriel-Gomes)
 
 [Diagrama Sequência - Mayara Honda - Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Diagrama-Sequencia-Mayara-Honda)
 
