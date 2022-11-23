@@ -13,7 +13,6 @@ TIA: 32134762
 |                                             |2. Mostra página de denúncia para o usuário                                        |
 |3. O usuário preenche os campos da página com as informações da denúncia|                                                        |
 |                                             |4. Mostra que a denúncia feita com sucesso                                         |
-|                                             |5. Armazena os dados                                                               |
 |                                             |6. Envia para um funcionário da Bicos para analisar                                | 
 |                                             |7. Envia uma notificação para o usuário com o feedback da denúncia                 |               
 
@@ -32,7 +31,6 @@ TIA: 32134762
 |                                             |2. Mostra página de denúncia para o usuário                                        |
 |3. O usuário preenche os campos da página com as informações da denúncia|                                                        |
 |                                             |4. Mostra que a denúncia feita com sucesso                                         |
-|                                             |5. Armazena os dados                                                               |
 |                                             |6. Envia para um funcionário da Bicos para analisar                                | 
 |7. O usuário cancela a denúncia              |                                                                                   |   
 |                                             |8. Sistema mostra que a denúncia foi canelada com sucesso                          |              
