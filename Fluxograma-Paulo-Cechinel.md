@@ -5,7 +5,7 @@
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
 |                                                                                   |1. Associa vagas disponíveis semelhantes ao seu perfil| 
-| 2.Se candidata na vaga de interesse                                               |                                               |
+|2. Se candidata na vaga de interesse                                               |                                               |
 |                                                                                   |3. Informa que a candidatura está em análise do contratante|                                                                                   
 |                                                                                   |4. O sistema informa que o candidato foi aprovado|                                               
 |                                                                                   |5.Fecha a vaga para o público e informa aos demais candidatos a reprovação|
@@ -36,7 +36,7 @@ Fluxo alternativo II (cenários descrevem formas alternativas de comportamento d
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
 |                                                                                   |1. Associa vagas disponíveis semelhantes ao seu perfil| 
-| 2.Se candidata na vaga de interesse                                               |                                               |
+|2. Se candidata na vaga de interesse                                               |                                               |
 |                                                                                   |3. Informa que a candidatura está em análise do contratante|                                        
 | 4. O usuário pede o cancelamento da candidatura                                   |                                               |
 | 5. O usuário confirma que quer o cancelamento da candidatura                      |                                               |
