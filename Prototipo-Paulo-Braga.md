@@ -1,6 +1,7 @@
 
 # 1- Candidatura nos bicos
 Aqui o user verá as vagas disponíveis e o estado de sua candidatura
+
 ![image](https://user-images.githubusercontent.com/88861376/203463628-56669574-c700-43e7-912c-121ccac0b628.png)
 
 ---
