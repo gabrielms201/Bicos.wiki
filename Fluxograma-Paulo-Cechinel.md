@@ -21,7 +21,7 @@ Fluxo alternativo I (cenários descrevem formas alternativas de comportamento do
 |Ator                                      |     Sistema                                                                            |
 |------------------------------------------|----------------------------------------------------------------------------------------|
 |                                                                                   |1. Associa vagas disponíveis semelhantes ao seu perfil| 
-| 2.Se candidata na vaga de interesse                                               |                                               |
+|2. Se candidata na vaga de interesse                                               |                                               |
 |                                                                                   |3. Informa que a candidatura está em análise do contratante|                                                                               
 |                                                                                   |4. O sistema informa que o candidato foi reprovado|                                               
 |                                                                                   |6. Fecha a vaga para o candidato recusado| 
