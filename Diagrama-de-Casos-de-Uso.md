@@ -1,7 +1,7 @@
-[Diagrama de casos de uso](https://i.imgur.com/t41eo2U.png)
+[Diagrama de casos de uso](https://i.imgur.com/zDqThv8.png)
 * [Cenário de negócio](https://github.com/gabrielms201/Bicos/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio)
 
-![](https://i.imgur.com/t41eo2U.png)
+![](https://i.imgur.com/zDqThv8.png)
 
 
 **Atores identificados:**
