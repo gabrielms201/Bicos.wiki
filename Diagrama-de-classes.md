@@ -33,7 +33,7 @@
 |Experiência profissional                  | Experiência profissional do usuário|
 |Idiomas                                   |Idiomas que o usuário possui conhecimento|
 
-## Serviço(Bico)[Pai] & ServiçoProposto[Filho] & ServiçoCandidatado[Filho]
+## Serviço(Bico)
 | Atributos                                | Descrição            |
 |------------------------------------------|----------------------|
 | Título                                   | Nome do serviço     |
