@@ -12,7 +12,7 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 ---
 
-# 3- Candidatura confirmada
+# 4- Candidatura confirmada
 
 ![image](https://user-images.githubusercontent.com/88861376/203810415-7ae0c725-4514-4d44-b805-da13772f831d.png)
 
@@ -22,7 +22,7 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 ---
 
-# 3- Dados da vaga + opção de cancelamento da candidatura
+# 5- Dados da vaga + opção de cancelamento da candidatura
 O sistema perguntará se o usuário tem certeza de sua decisão
 
 ![image](https://user-images.githubusercontent.com/88861376/203463670-2a8e3169-9533-4df2-a349-73a96605a3f6.png)
