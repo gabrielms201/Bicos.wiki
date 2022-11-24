@@ -29,7 +29,7 @@ O sistema perguntará se o usuário tem certeza de sua decisão
 
 ---
 
-# 4- Direcionamento para as vagas disponíveis
+# 6- Direcionamento para as vagas disponíveis
 Após o cancelamento (ou o usuário opte por não cancelar a candidatura) o sistema direcionará o usuário para as vagas disponíveis
 
 ![image](https://user-images.githubusercontent.com/88861376/203463694-948b3cbc-ea39-4171-9b5d-c5e8d7a21dab.png)
