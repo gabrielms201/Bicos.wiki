@@ -6,9 +6,15 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 ---
 
-# 2- Dados da vaga
+# 2- Dados da vaga + candidatura
 
 ![image](https://user-images.githubusercontent.com/88861376/203809353-2aee01e3-f07b-4b07-9c3b-02efecf27b9d.png)
+
+---
+
+# 3- Candidatura confirmada
+
+![image](https://user-images.githubusercontent.com/88861376/203809553-e7404383-8e70-4392-9946-b717b38faf1b.png)
 
 ---
 
