@@ -12,7 +12,7 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 ---
 
-# 4- Candidatura confirmada
+# 3- Candidatura confirmada
 
 ![image](https://user-images.githubusercontent.com/88861376/203810415-7ae0c725-4514-4d44-b805-da13772f831d.png)
 
