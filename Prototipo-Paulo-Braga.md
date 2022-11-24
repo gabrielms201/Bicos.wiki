@@ -8,7 +8,7 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 # 2- Dados da vaga + candidatura
 
-![image](https://user-images.githubusercontent.com/88861376/203809353-2aee01e3-f07b-4b07-9c3b-02efecf27b9d.png)
+![image](https://user-images.githubusercontent.com/88861376/203810576-1eb4bda6-2827-4afb-89fc-89de91bc53fa.png)
 
 ---
 
