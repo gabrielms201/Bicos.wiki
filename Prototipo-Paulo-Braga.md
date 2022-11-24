@@ -14,7 +14,21 @@ Aqui o user verá as vagas disponíveis e o estado de sua candidatura
 
 # 3- Candidatura confirmada
 
-![image](https://user-images.githubusercontent.com/88861376/203809553-e7404383-8e70-4392-9946-b717b38faf1b.png)
+9:41
+Olá Muquinha
+Serviço que voce se candidatou:
+Professor substituto C
+Aviso
+
+
+Obrigado pelo seu interesse na vaga, quando tivermos uma resposta nós te diremos, ok?
+
+
+
+Boa sorte!
+😀
+
+Continuar
 
 ---
 
