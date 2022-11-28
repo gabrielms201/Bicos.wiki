@@ -12,6 +12,7 @@ link: [Protótipo Envia Pagamento](https://github.com/gabrielms201/Bicos/wiki/Pr
 ## Diagrama de Sequência - Envia Pagamento
 
 
-![diagramaSequenciasCropped](https://user-images.githubusercontent.com/84352902/203466827-66ba2a19-5886-47a6-8480-2df8b3fbe570.png)
+![diagrama de sequencias](https://user-images.githubusercontent.com/84352902/204170623-ce58b189-c6c0-4809-a486-71b20632ad65.png)
+
 
 
